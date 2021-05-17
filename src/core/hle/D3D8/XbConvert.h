@@ -72,9 +72,6 @@ extern BOOL EmuXBFormatIsDepthBuffer(xbox::X_D3DFORMAT Format);
 // convert from xbox to pc color formats
 extern D3DFORMAT EmuXB2PC_D3DFormat(xbox::X_D3DFORMAT Format);
 
-// convert from pc to xbox color formats
-extern xbox::X_D3DFORMAT EmuPC2XB_D3DFormat(D3DFORMAT Format, bool bPreferLinear = true);
-
 // convert from xbox to pc d3d lock flags
 extern DWORD EmuXB2PC_D3DLock(DWORD Flags);
 
